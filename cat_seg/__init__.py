@@ -1,0 +1,78 @@
+# Copyright (c) Facebook, Inc. and its affiliates.
+from . import data  # register all new datasets
+from . import modeling
+
+# config
+from .config import add_cat_seg_config
+
+# dataset loading
+from .data.dataset_mappers.detr_panoptic_dataset_mapper import DETRPanopticDatasetMapper
+from .data.dataset_mappers.mask_former_panoptic_dataset_mapper import (
+    MaskFormerPanopticDatasetMapper,
+)
+from .data.dataset_mappers.mask_former_semantic_dataset_mapper import (
+    MaskFormerSemanticDatasetMapper,
+)
+
+# models
+# cat_seg_model_testv4_v2_distillation
+# cat_seg_model_testv4_v2_distillation_crossfusion
+# cat_seg_model_FPN
+# cat_seg_model_testv4_v2_dis_DEQfusion
+# cat_seg_model_testv4_v2_distillation_Orthogonal_Projection_Fusion
+# cat_seg_model_testv4_v2_distillation_linear_weight_fusion
+# cat_seg_model_testv4_v2_distillation_gate_fusion
+# cat_seg_model_testv4_v2_distillation_gate_atten_fusion
+# cat_seg_model_testv4_v2_distillation_contras_fusion
+# cat_seg_model_testv4_v2_distillation_gate_smart_fusion
+# cat_seg_model_testv4_v2_dis_multi_image
+# cat_seg_model_testv4_v2_distillation_gate_smart_1_fusion
+# cat_seg_model_testv4_v2_distillation_smartfusion_shawpod
+# cat_seg_model_testv4_v2_distillation_smart_test
+# cat_seg_model_testv4_v2_distillation_gate_smart_fusion
+# cat_seg_model_testv4_v2_distillation_smart_test1
+# cat_seg_model_testv4_v2_distillation_smart_test3
+# cat_seg_model_testv4_v2_distillation_smart_test4
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_1
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_a
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_b
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d  (44.22/39.50/45.36)(17k)
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e  (45.06/40.79/46.09)(14k)
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_f
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split1
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split3
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e_split3
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_f_split3
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d2_split3
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_uec_split1
+# cat_seg_model_testv4_v2_distillation_samrt_noedge_split1
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_uec_split3
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split1_Large
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split2_Large
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split3_Large
+# cat_seg_model
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split1_Large_uec
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split2_Large_uec
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_split3_Large_uec
+
+# cat_seg_model_concept
+# cat_seg_model
+# cat_seg_model_concept_1
+# cat_seg_model_concept_3
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e_3d_2
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e_ablation_edge
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e_ablation_ingre
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_copy
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_d_copy_edge_ablation
+
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e_chongpao
+
+# cat_seg_model_no_distillation
+# cat_seg_model_testv4_v2_distillation_samrt_edge_test_e_chongpao
+
+from .cat_seg_model import CATSeg
+    
+from .test_time_augmentation import SemanticSegmentorWithTTA  # _OSF_fusion
