@@ -18,4 +18,5 @@ Official implementation of our paper accepted by *IEEE Transactions on Image Pro
 
 ## 🏗️ Framework
 
-![IGUS-Seg Framework](assets/framework.png)
+<img width="9500" height="5870" alt="frame" src="https://github.com/user-attachments/assets/ee1d55d7-d0db-4aa3-ab17-a85ac8884bcd" />
+
