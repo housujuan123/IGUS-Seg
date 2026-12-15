@@ -20,3 +20,43 @@ Official implementation of our paper accepted by *IEEE Transactions on Image Pro
 
 <img width="9500" height="5870" alt="frame" src="https://github.com/user-attachments/assets/ee1d55d7-d0db-4aa3-ab17-a85ac8884bcd" />
 
+## 🚀 Getting Started
+
+### Environment Setup
+
+IGUS-Seg is implemented in PyTorch and built upon Detectron2.
+
+Our development environment is as follows:
+
+- Python 3.8
+- PyTorch 1.13.1
+- CUDA 11.7
+
+Create a virtual environment:
+
+```bash
+conda create -n igusseg python=3.8 -y
+conda activate igusseg
+```
+
+Install PyTorch:
+
+```bash
+pip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 --extra-index-url https://download.pytorch.org/whl/cu117
+```
+
+Install additional dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## 🙏 Acknowledgements
+
+Our implementation is based on
+[CAT-Seg](https://github.com/KU-CVLAB/CAT-Seg),
+[Detectron2](https://github.com/facebookresearch/detectron2),
+and [CLIP](https://github.com/openai/CLIP).
+We sincerely thank the authors for their excellent work
+and publicly available code.
+
