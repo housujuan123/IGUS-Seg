@@ -60,3 +60,19 @@ and [CLIP](https://github.com/openai/CLIP).
 We sincerely thank the authors for their excellent work
 and publicly available code.
 
+## 📖 Citation
+
+If you find our work helpful for your research, please consider citing our paper:
+
+```bibtex
+@article{wang2026igusseg,
+  title={{IGUS-Seg}: An Ingredient-Guided Knowledge Transfer with Uncertainty-aware Supervision for Open-Vocabulary Food Segmentation},
+  author={Wang, Sen and Xiong, Hao and Min, Weiqing and Hou, Sujuan and Zhou, Huiyu and Wang, Jing and Jiang, Shuqiang},
+  journal={IEEE Transactions on Image Processing},
+  year={2026},
+  note={Early Access},
+  publisher={IEEE},
+  doi={10.1109/TIP.2026.3765797}
+}
+```
+
